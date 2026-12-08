@@ -11,7 +11,7 @@ On Darwin the ICD is MoltenVK. `brew install molten-vk` (or a copy of `libMolten
 ## The simple case
 
 ```bash
-epm add echolang/libvulkan --git https://github.com/echolang/libvulkan --range ^0.1
+epm add echolang/libvulkan
 ```
 
 That is all for the table. For a window, add libglfw too.
