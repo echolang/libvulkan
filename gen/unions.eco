@@ -305,5 +305,7 @@ private function appendZeroAssigns(string& $out, const array<string>& $assigns) 
 private function appendOverlay(string& $out, const string& $storage, const string& $src, int32 $bytes) : void
 {
     $n = $bytes as uint64;
-    $out->append("        mem::copy<uint8>(ptr<uint8>(&$this->{$storage}), ptr<uint8>(&{$src}), {$n});\n");
+    $out->append("        unsafe \{\n");
+    $out->append("            mem::copy<uint8>(ptr<uint8>(&$this->{$storage}), ptr<const uint8>(&{$src}), {$n});\n");
+    $out->append("        }\n");
 }

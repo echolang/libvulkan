@@ -52,6 +52,9 @@ private function defaultExts() : array<string>
     $a[] = 'VK_KHR_xcb_surface';
     $a[] = 'VK_KHR_xlib_surface';
     $a[] = 'VK_KHR_win32_surface';
+    $a[] = 'VK_KHR_deferred_host_operations';
+    $a[] = 'VK_KHR_acceleration_structure';
+    $a[] = 'VK_KHR_ray_query';
 
     return $a;
 }

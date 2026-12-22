@@ -168,7 +168,7 @@ Wrappers are `#[inline]`. They do one thing: peel handles and call the function 
 
 The committed `src/vk.eco` is Vulkan **1.3** plus the WSI, portability, debug, and 1.3-promotion extensions the generator defaults to:
 
-`VK_KHR_surface`, `VK_KHR_swapchain`, `VK_KHR_portability_enumeration`, `VK_KHR_portability_subset`, `VK_KHR_dynamic_rendering`, `VK_KHR_synchronization2`, `VK_KHR_timeline_semaphore`, `VK_KHR_copy_commands2`, `VK_EXT_extended_dynamic_state`, `VK_EXT_debug_utils`, `VK_EXT_metal_surface`, `VK_MVK_macos_surface`, `VK_KHR_xcb_surface`, `VK_KHR_xlib_surface`, `VK_KHR_win32_surface`.
+`VK_KHR_surface`, `VK_KHR_swapchain`, `VK_KHR_portability_enumeration`, `VK_KHR_portability_subset`, `VK_KHR_dynamic_rendering`, `VK_KHR_synchronization2`, `VK_KHR_timeline_semaphore`, `VK_KHR_copy_commands2`, `VK_EXT_extended_dynamic_state`, `VK_EXT_debug_utils`, `VK_EXT_metal_surface`, `VK_MVK_macos_surface`, `VK_KHR_xcb_surface`, `VK_KHR_xlib_surface`, `VK_KHR_win32_surface`, and for ray queries `VK_KHR_deferred_host_operations`, `VK_KHR_acceleration_structure`, `VK_KHR_ray_query`.
 
 The generator is a target of this module, written in Echo:
 
